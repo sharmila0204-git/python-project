@@ -1,0 +1,26 @@
+customer_id,customer_name,city,signup_date,customer_segment,year,month,day,day_name
+1,Aarav Sharma,Bengaluru,2025-01-10,Premium,2025,1,10,Friday
+2,Diya Iyer,Mumbai,2025-01-18,Regular,2025,1,18,Saturday
+3,Rohan Mehta,Delhi,2025-02-02,Premium,2025,2,2,Sunday
+4,Ananya Rao,Bengaluru,2025-02-15,New,2025,2,15,Saturday
+5,Vikram Singh,Pune,2025-02-20,Regular,2025,2,20,Thursday
+6,Ishita Das,Kolkata,2025-03-01,Premium,2025,3,1,Saturday
+7,Kabir Nair,Chennai,2025-03-08,Regular,2025,3,8,Saturday
+8,Meera Kapoor,Hyderabad,2025-03-12,New,2025,3,12,Wednesday
+9,Arjun Patel,Ahmedabad,2025-03-19,Premium,2025,3,19,Wednesday
+10,Sneha Roy,Kolkata,2025-03-25,Regular,2025,3,25,Tuesday
+11,Rahul Verma,Delhi,2025-04-01,Regular,2025,4,1,Tuesday
+12,Pooja Shah,Mumbai,2025-04-06,New,2025,4,6,Sunday
+13,Aditya Menon,Chennai,2025-04-15,Premium,2025,4,15,Tuesday
+14,Nisha Gupta,Pune,2025-04-20,Regular,2025,4,20,Sunday
+15,Karan Malhotra,Bengaluru,2025-05-01,Premium,2025,5,1,Thursday
+16,Riya Bose,Hyderabad,2025-05-05,New,2025,5,5,Monday
+17,Siddharth Jain,Ahmedabad,2025-05-12,Regular,2025,5,12,Monday
+18,Tanya Sinha,Delhi,2025-05-18,Premium,2025,5,18,Sunday
+19,Manish Kulkarni,Pune,2025-06-01,Regular,2025,6,1,Sunday
+20,Neha Krishnan,Chennai,2025-06-07,New,2025,6,7,Saturday
+21,Yash Agarwal,Mumbai,2025-06-15,Premium,2025,6,15,Sunday
+22,Maya Sen,Kolkata,2025-06-20,Regular,2025,6,20,Friday
+23,Dev Joshi,Hyderabad,2025-06-25,New,2025,6,25,Wednesday
+24,Sana Khan,Bengaluru,2025-07-02,Premium,2025,7,2,Wednesday
+25,Om Prakash,Delhi,2025-07-10,Unknown,2025,7,10,Thursday
